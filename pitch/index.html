@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>LiveVibe — Living Pitch (PF1 v0.1)</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-layout="cards" data-floor="AGENTS" data-open-evidence="">
+  <header class="bar">
+    <div class="brand">
+      <strong id="venture"></strong>
+      <span id="tagline" class="muted"></span>
+    </div>
+    <nav class="layouts" aria-label="Layout">
+      <button data-set-layout="cards">Cards</button>
+      <button data-set-layout="quadrants">Quadrants</button>
+      <button data-set-layout="floating">Floating</button>
+      <button data-set-layout="fullscreen">Full</button>
+    </nav>
+  </header>
+
+  <section id="concierge" class="concierge">
+    <p>Concierge: this pitch is presented by <b>synthetic AI presenters</b>. Every claim links to evidence. Unverified questions go to the human founder.</p>
+    <button id="start" class="primary">Start pitch</button>
+  </section>
+
+  <main id="stage" class="stage">
+    <div id="presenters" class="presenters"></div>
+    <section class="scene">
+      <h2 id="scene-title"></h2>
+      <ol id="log" class="log" aria-live="polite"></ol>
+    </section>
+  </main>
+
+  <aside id="evidence" class="evidence" hidden>
+    <h3>Evidence</h3>
+    <dl id="evidence-body"></dl>
+    <button id="close-evidence">Close</button>
+  </aside>
+
+  <footer class="controls">
+    <button id="interrupt" class="danger" title="Space">✋ Interrupt</button>
+    <button id="resume">Resume</button>
+    <button id="next">Next scene</button>
+    <form id="ask-form">
+      <input id="ask" placeholder="Ask the presenters…" autocomplete="off" />
+      <button id="mic" type="button" title="Voice question">🎙</button>
+      <button type="submit">Ask</button>
+    </form>
+    <small id="record" class="muted"></small>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

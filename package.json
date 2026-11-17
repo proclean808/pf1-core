@@ -1,0 +1,15 @@
+{
+  "name": "pf1-core",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "PlatFormula.One Architecture Freeze v0.1 — clean reference build (governance kernel + interactive pitch module).",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node scripts/demo.js",
+    "scan": "node scripts/secret-scan.js .",
+    "check": "npm run scan && npm test"
+  }
+}
